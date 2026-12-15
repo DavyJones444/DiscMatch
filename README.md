@@ -26,9 +26,8 @@ Paste any tracklist (`Artist - Title`) and query the **MusicBrainz database** to
 
 Since **DiscMatch** runs 100% client-side in your browser, you can either run it locally or host it statically:
 
-1. **Run Locally:** Download `discmatch.html` (or `index.html`) and open it directly in any modern web browser.
+1. **Run Locally:** Download `index.html` and open it directly in any modern web browser.
 2. **Host on GitHub Pages or Your Own Server:**
-   * Rename `discmatch.html` to `index.html`.
    * Push the file to your GitHub repository.
    * Enable **Settings → Pages** on the `main` branch—done.
 
